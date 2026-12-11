@@ -328,3 +328,9 @@ footer { text-align: center; padding: 40px; background: white; color: var(--text
 @media (max-width: 768px) {
     .projects-grid.featured { grid-template-columns: 1fr; }
 }
+
+/* --- EXPERIENCE STACK --- */
+.experience-stack { display: flex; flex-direction: column; gap: 30px; }
+.exp-summary { color: var(--text-dark); font-size: 1.05rem; margin-bottom: 18px; }
+.exp-tags { margin-top: 20px; }
+.exp-tags span { background: #eef2ff; border-color: #c7d2fe; font-size: 0.85rem; padding: 6px 14px; }
