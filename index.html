@@ -63,6 +63,7 @@
                     With a background spanning from Bangalore to New York, I specialize in turning fragmented datasets into clear, actionable insights. 
                     My recent work ranges from a <span class="highlight">cost-aware LLM router</span> that cuts a simulated GPT-4 bill by more than half,
                     to a <span class="highlight">safety-aware walking route planner</span> for Manhattan built on NYC open data, to real-time network anomaly detection with Snort and unsupervised ML.
+                    As an AI Research Assistant at Binghamton, I build document-extraction pipelines over hundreds of municipal ethics codes for a public administration study.
                     I care about measuring honestly: beating real baselines, avoiding leakage, and saying where a model breaks.
                 </p>
             </div>
@@ -119,20 +120,47 @@
     <section id="experience" class="section white-bg">
         <div class="container reveal">
             <h2 class="section-title">Experience</h2>
-            <div class="experience-card">
-                <div class="exp-header">
-                    <div>
-                        <h3>Boundless Impact Research & Analytics</h3>
-                        <span class="role">Research Intern</span>
+            <div class="experience-stack">
+                <div class="experience-card">
+                    <div class="exp-header">
+                        <div>
+                            <h3>Binghamton University, State University of New York</h3>
+                            <span class="role">AI Research Assistant</span>
+                        </div>
+                        <span class="date">Sep 2026 – Present | Binghamton, NY</span>
                     </div>
-                    <span class="date">Sep 2025 – Present | Remote</span>
+                    <p class="exp-summary">Research assistant on a study of municipal ethics regulation across New York local governments, supporting a manuscript under preparation for <em>Public Administration Review</em>.</p>
+                    <ul class="exp-list">
+                        <li>Built a Python pipeline that extracts 21 policy provisions from 655 municipal ethics codes in PDF form, using pdfplumber for text extraction and pattern matching for provision detection, with geographic identifiers preserved so outputs merge directly with state fiscal and spatial datasets.</li>
+                        <li>Designed the coding framework from primary legal sources (New York General Municipal Law Article 18 and the state Model Code of Ethics), classifying each provision as statutorily mandated or locally discretionary so that variation in municipal choice could be separated from baseline compliance.</li>
+                        <li>Validated extraction accuracy against source documents and found one variable undercounting by 47 percentage points because municipalities used different statutory language for the same requirement; corrected it and built a regression test suite from hand-verified cases to prevent recurrence.</li>
+                        <li>Hand-verified a 169-municipality sample to establish a measured error rate, identifying false positives where dollar figures belonged to reporting thresholds, exemptions or penalties rather than the provision being measured.</li>
+                        <li>Extracted stated gift-acceptance limits across the corpus and found that while most municipalities adopt the state's threshold, a substantial minority set stricter limits: a previously undocumented variation that is now the basis of a planned second paper.</li>
+                    </ul>
+                    <div class="tags exp-tags">
+                        <span>Python</span><span>pandas</span><span>pdfplumber</span><span>regex</span><span>Google Cloud Vertex AI</span>
+                    </div>
                 </div>
-                <ul class="exp-list">
-                    <li>Collecting, cleaning, and organizing research datasets for impact investment analysis.</li>
-                    <li>Creating analytical visuals and dashboards that support reports and client presentations.</li>
-                    <li>Integrating quantitative findings into strategic proposals to drive data-driven reporting.</li>
-                    <li>Researching and analyzing market trends to identify patterns in financial mechanisms.</li>
-                </ul>
+
+                <div class="experience-card">
+                    <div class="exp-header">
+                        <div>
+                            <h3>Boundless Impact Research &amp; Analytics</h3>
+                            <span class="role">Research Intern</span>
+                        </div>
+                        <span class="date">Sep 2025 – Dec 2025 | Remote</span>
+                    </div>
+                    <p class="exp-summary">Researched the life-cycle environmental impacts of conventional protein production compared with plant-based meat alternatives.</p>
+                    <ul class="exp-list">
+                        <li>Screened and synthesized 1,000+ research sources, using Excel, Python and R to organize and analyze findings.</li>
+                        <li>Compared protein sources across five LCA indicators: greenhouse gas emissions, land use, water use, energy consumption and waste.</li>
+                        <li>Evaluated data quality and reconciled conflicting evidence across studies.</li>
+                        <li>Translated complex findings into concise research summaries supporting the firm's comparative analysis.</li>
+                    </ul>
+                    <div class="tags exp-tags">
+                        <span>Excel</span><span>Python</span><span>R</span><span>Life-Cycle Assessment</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -174,7 +202,7 @@
                 <div class="skill-category">
                     <h3>Tools &amp; DB</h3>
                     <div class="tags">
-                        <span>Hadoop</span><span>Spark</span><span>MongoDB</span><span>PostgreSQL</span><span>RESTful APIs</span><span>JSON</span><span>Snort</span><span>Git</span>
+                        <span>Google Cloud Vertex AI</span><span>pdfplumber</span><span>Excel</span><span>Hadoop</span><span>Spark</span><span>MongoDB</span><span>PostgreSQL</span><span>RESTful APIs</span><span>JSON</span><span>Snort</span><span>Git</span>
                     </div>
                 </div>
             </div>
