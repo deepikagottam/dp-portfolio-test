@@ -334,3 +334,21 @@ footer { text-align: center; padding: 40px; background: white; color: var(--text
 .exp-summary { color: var(--text-dark); font-size: 1.05rem; margin-bottom: 18px; }
 .exp-tags { margin-top: 20px; }
 .exp-tags span { background: #eef2ff; border-color: #c7d2fe; font-size: 0.85rem; padding: 6px 14px; }
+
+/* --- CERTIFICATIONS --- */
+.certs-block { margin-top: 90px; }
+.certs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+.cert-card { display: flex; gap: 20px; align-items: flex-start; background: white; padding: 30px; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.06); border: 1px solid rgba(0,0,0,0.05); }
+.cert-badge { flex: 0 0 64px; height: 64px; border-radius: 14px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 800; font-size: 1.1rem; letter-spacing: 1px; }
+.cert-aws { background: #232f3e; box-shadow: inset 0 -4px 0 #ff9900; }
+.cert-bu { background: #005a43; }
+.cert-body h3 { font-size: 1.2rem; line-height: 1.35; margin-bottom: 4px; }
+.cert-issuer { display: block; color: var(--primary); font-weight: 600; font-size: 0.95rem; margin-bottom: 10px; }
+.cert-meta { color: var(--text-light); font-size: 0.9rem; }
+.cert-id { overflow-wrap: anywhere; font-size: 0.82rem; }
+.cert-body .p-links { display: flex; gap: 20px; flex-wrap: wrap; padding-top: 14px; }
+@media (max-width: 768px) {
+    .certs-grid { grid-template-columns: 1fr; }
+    .cert-card { padding: 22px; gap: 16px; }
+    .cert-badge { flex-basis: 48px; height: 48px; font-size: 0.9rem; border-radius: 12px; }
+}
